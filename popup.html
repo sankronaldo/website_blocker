@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Website Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="title-row">
+        <img src="icons/icon48.png" alt="Logo" class="logo">
+        <h1>Website Blocker</h1>
+      </div>
+      <span id="status-summary" class="summary">0 blocked</span>
+    </header>
+
+    <form id="add-form" class="add-form" novalidate>
+      <input
+        type="text"
+        id="url-input"
+        placeholder="Paste URL (e.g. youtube.com)"
+        autocomplete="off"
+        spellcheck="false"
+      >
+      <button type="submit" id="add-btn">Add</button>
+    </form>
+    <p id="error-msg" class="error-msg" role="alert" hidden></p>
+
+    <main>
+      <ul id="site-list" class="site-list"></ul>
+      <div id="empty-state" class="empty-state">
+        <p>No websites added yet.</p>
+        <span>Paste a URL above to get started.</span>
+      </div>
+    </main>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
